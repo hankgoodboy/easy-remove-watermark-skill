@@ -1,0 +1,16 @@
+{
+  "name": "easy-remove-watermark-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Codex skill for removing visible Gemini image watermarks from authorized local image files.",
+  "homepage": "https://easyremovewatermark.com/",
+  "license": "MIT",
+  "scripts": {
+    "cli": "node scripts/run.mjs",
+    "smoke": "node scripts/run.mjs --help"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}

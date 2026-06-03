@@ -1,0 +1,6 @@
+interface:
+  display_name: "Easy Remove Watermark"
+  short_description: "Remove Gemini watermarks from local images"
+  default_prompt: "Use $easy-remove-watermark to remove the Gemini watermark from my local image and save a clean output."
+policy:
+  allow_implicit_invocation: true
